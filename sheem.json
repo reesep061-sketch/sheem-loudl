@@ -1,0 +1,18 @@
+{
+  "id": "com.deeeeone.loudl",
+  "name": "Loudl",
+  "description": "Stream tracks via loudl.top (SoundCloud, Tidal, Bandcamp)",
+  "version": "1.0.0",
+  "licence": "MIT",
+  "entry": "worker.js",
+  "does": [
+    "stream"
+  ],
+  "hosts": [
+    "loudl.top",
+    "api-v2.soundcloud.com",
+    "api.deezer.com"
+  ],
+  "settings": [],
+  "resources": []
+}
